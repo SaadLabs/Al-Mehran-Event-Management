@@ -70,7 +70,8 @@ body {
     height: 80px;
   }
   
-  .logo h1 {
+  .logo h1,
+  .logo .logo-title {
     font-size: 24px;
     font-weight: 700;
     color: whitesmoke;
