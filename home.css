@@ -77,7 +77,9 @@ body {
     color: whitesmoke;
   }
   
-  .logo span {
+  .logo span, .logo .logo-subtitle {
+    font-size: 24px;
+    font-weight: 700;
     color: var(--primary-color);
   }
   
